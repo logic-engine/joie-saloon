@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joie Salon & Spa | Premium Beauty & Wellness Karachi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="index.css">
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-serif tracking-widest font-bold">
+                JOIE <span class="text-emerald-500 font-light text-sm block -mt-2">SALON & SPA</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-medium">
+                <a href="#home" class="hover:text-emerald-400 transition">Home</a>
+                <a href="#services" class="hover:text-emerald-400 transition">Services</a>
+                <a href="#about" class="hover:text-emerald-400 transition">About</a>
+                <a href="#gallery" class="hover:text-emerald-400 transition">Gallery</a>
+                <a href="#contact" class="hover:text-emerald-400 transition">Contact</a>
+            </div>
+            <button onclick="toggleBooking()" class="hidden md:block btn-premium px-8 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider">
+                Book Now
+            </button>
+            <!-- Mobile Menu Toggle -->
+            <button class="md:hidden text-2xl" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center justify-center pt-20 text-center px-4">
+        <div class="max-w-4xl">
+            <span class="inline-block text-emerald-400 tracking-[0.5em] uppercase text-xs mb-4 opacity-0 animate-[fadeIn_1s_ease_forwards]">Experience Pure Joy</span>
+            <h1 class="text-5xl md:text-8xl font-serif mb-6 leading-tight opacity-0 animate-[fadeInUp_1s_0.3s_ease_forwards]">
+                Where Beauty <br><span class="italic text-emerald-500">Meets Relaxation</span>
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl mb-10 max-w-2xl mx-auto font-light leading-relaxed opacity-0 animate-[fadeInUp_1s_0.6s_ease_forwards]">
+                Karachi's most exclusive destination for premium hair artistry, therapeutic spa rituals, and transformative skincare.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4 opacity-0 animate-[fadeInUp_1s_0.9s_ease_forwards]">
+                <button onclick="toggleBooking()" class="btn-premium px-10 py-4 rounded-full font-bold uppercase tracking-widest text-sm">
+                    Book an Appointment
+                </button>
+                <a href="https://maps.app.goo.gl/y7MueN1KDNZW9rGp7" target="_blank" class="border border-white/20 hover:bg-white/10 px-10 py-4 rounded-full font-bold uppercase tracking-widest text-sm transition">
+                    View Location
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-[#0a0a0a] px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-serif mb-4">Artisanal Services</h2>
+                <div class="h-1 w-20 bg-emerald-500 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="emerald-card p-8 rounded-2xl reveal">
+                    <div class="w-16 h-16 bg-emerald-900/30 rounded-full flex items-center justify-center mb-6 border border-emerald-500/20">
+                        <i class="fas fa-cut text-2xl text-emerald-400"></i>
+                    </div>
+                    <h3 class="text-xl font-serif mb-4">Hair Artistry</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Expert cuts, couture coloring, and organic treatments tailored to your lifestyle.</p>
+                    <ul class="text-xs text-gray-500 space-y-2 mb-6">
+                        <li>• Signature Haircuts</li>
+                        <li>• Balayage & Ombre</li>
+                        <li>• Keratin Treatments</li>
+                    </ul>
+                    <span class="text-emerald-500 font-bold">Starts PKR 2,500</span>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="emerald-card p-8 rounded-2xl reveal">
+                    <div class="w-16 h-16 bg-emerald-900/30 rounded-full flex items-center justify-center mb-6 border border-emerald-500/20">
+                        <i class="fas fa-spa text-2xl text-emerald-400"></i>
+                    </div>
+                    <h3 class="text-xl font-serif mb-4">Zen Spa</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Escape reality with our therapeutic massages and holistic body rituals.</p>
+                    <ul class="text-xs text-gray-500 space-y-2 mb-6">
+                        <li>• Deep Tissue Massage</li>
+                        <li>• Aromatherapy</li>
+                        <li>• Hot Stone Ritual</li>
+                    </ul>
+                    <span class="text-emerald-500 font-bold">Starts PKR 4,000</span>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="emerald-card p-8 rounded-2xl reveal">
+                    <div class="w-16 h-16 bg-emerald-900/30 rounded-full flex items-center justify-center mb-6 border border-emerald-500/20">
+                        <i class="fas fa-magic text-2xl text-emerald-400"></i>
+                    </div>
+                    <h3 class="text-xl font-serif mb-4">Facial Glow</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Advanced dermatological facials using world-class premium products.</p>
+                    <ul class="text-xs text-gray-500 space-y-2 mb-6">
+                        <li>• HydraFacial MD</li>
+                        <li>• Anti-Aging Therapy</li>
+                        <li>• Detox Facials</li>
+                    </ul>
+                    <span class="text-emerald-500 font-bold">Starts PKR 3,500</span>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="emerald-card p-8 rounded-2xl reveal">
+                    <div class="w-16 h-16 bg-emerald-900/30 rounded-full flex items-center justify-center mb-6 border border-emerald-500/20">
+                        <i class="fas fa-crown text-2xl text-emerald-400"></i>
+                    </div>
+                    <h3 class="text-xl font-serif mb-4">Bridal Studio</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Making your special day unforgettable with high-glam couture makeup.</p>
+                    <ul class="text-xs text-gray-500 space-y-2 mb-6">
+                        <li>• Signature Bridal</li>
+                        <li>• Party Glam</li>
+                        <li>• Engagement Look</li>
+                    </ul>
+                    <span class="text-emerald-500 font-bold">Custom Packages</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="py-20 bg-[#050505] overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative reveal">
+                <div class="absolute -top-10 -left-10 w-40 h-40 bg-emerald-500/10 rounded-full blur-3xl"></div>
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="About Joie" class="rounded-3xl border border-white/10 relative z-10 shadow-2xl">
+            </div>
+            <div class="reveal">
+                <h2 class="text-4xl font-serif mb-6">The Joie Philosophy</h2>
+                <p class="text-gray-400 mb-8 leading-relaxed">"Joie" means Joy in French, and that is exactly what we aim to provide. We believe that true beauty is born from a healthy balance of mind, body, and spirit. Located in the heart of Bukhari Commercial, Karachi, we offer a sanctuary away from the city's hustle.</p>
+                <div class="grid grid-cols-2 gap-6 mb-10">
+                    <div>
+                        <h4 class="text-emerald-500 font-bold text-lg mb-2">10+</h4>
+                        <p class="text-xs text-gray-500 uppercase">Expert Stylists</p>
+                    </div>
+                    <div>
+                        <h4 class="text-emerald-500 font-bold text-lg mb-2">5000+</h4>
+                        <p class="text-xs text-gray-500 uppercase">Happy Clients</p>
+                    </div>
+                    <div>
+                        <h4 class="text-emerald-500 font-bold text-lg mb-2">Premium</h4>
+                        <p class="text-xs text-gray-500 uppercase">Imported Products</p>
+                    </div>
+                    <div>
+                        <h4 class="text-emerald-500 font-bold text-lg mb-2">Private</h4>
+                        <p class="text-xs text-gray-500 uppercase">Spa Suites</p>
+                    </div>
+                </div>
+                <button onclick="toggleBooking()" class="text-emerald-400 font-bold border-b border-emerald-400 pb-1 hover:text-emerald-300 transition">Discover More →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery / Transformation -->
+    <section id="gallery" class="py-24 bg-[#0a0a0a]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
+                <div>
+                    <h2 class="text-4xl font-serif mb-4">Our Visual Story</h2>
+                    <p class="text-gray-400 max-w-md">Browse through our signature transformations and serene environment.</p>
+                </div>
+                <a href="#" class="mt-4 md:mt-0 text-sm tracking-widest uppercase text-emerald-500 hover:underline">View Instagram</a>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 reveal">
+                <div class="aspect-square bg-gray-900 rounded-xl overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Spa" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+                <div class="aspect-[3/4] md:row-span-2 bg-gray-900 rounded-xl overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Hair" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+                <div class="aspect-square bg-gray-900 rounded-xl overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Makeup" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+                <div class="aspect-square bg-gray-900 rounded-xl overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Spa Room" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+                <div class="aspect-square bg-gray-900 rounded-xl overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Products" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+                <div class="aspect-square bg-gray-900 rounded-xl overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Skincare" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-emerald-950/20">
+        <div class="max-w-4xl mx-auto px-6 text-center reveal">
+            <i class="fas fa-quote-left text-4xl text-emerald-500/20 mb-8"></i>
+            <p class="text-2xl md:text-3xl font-serif italic mb-8 leading-relaxed">
+                "The best salon experience in Karachi. Joie Salon & Spa understands luxury. Their hair spa is divine, and the staff is exceptionally professional."
+            </p>
+            <div class="flex items-center justify-center gap-4">
+                <div class="w-12 h-12 rounded-full bg-emerald-500 overflow-hidden flex items-center justify-center font-bold">SM</div>
+                <div class="text-left">
+                    <h5 class="font-bold">Sara Mansoor</h5>
+                    <p class="text-xs text-gray-500 uppercase tracking-widest">Bridal Client</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-[#0a0a0a]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div class="reveal">
+                    <h2 class="text-4xl font-serif mb-8">Visit the Sanctuary</h2>
+                    <div class="space-y-6 mb-12">
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-map-marker-alt text-emerald-500 mt-1"></i>
+                            <p class="text-gray-400">Shop no. 1, Plot 39C, 6 Street 13, Phase Bukhari Commercial Area, Karachi, Pakistan</p>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-phone-alt text-emerald-500 mt-1"></i>
+                            <a href="tel:03002033143" class="text-gray-400 hover:text-emerald-500 transition">0300-2033143</a>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-clock text-emerald-500 mt-1"></i>
+                            <p class="text-gray-400">Mon - Sun: 11:00 AM - 09:00 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="rounded-2xl overflow-hidden border border-white/10 h-64">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3621.393457190365!2d67.0658392150015!3d24.81622348407421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33d596637841f%3A0x88484e5b602157be!2sJoie%20Salon%20%26%20Spa!5e0!3m2!1sen!2s!4v1715694801211!5m2!1sen!2s" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="emerald-card p-10 rounded-3xl reveal">
+                    <h3 class="text-2xl font-serif mb-6">Send an Inquiry</h3>
+                    <form onsubmit="event.preventDefault(); showMessage();" class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <input type="text" placeholder="First Name" required class="bg-white/5 border border-white/10 rounded-lg p-4 w-full focus:outline-none focus:border-emerald-500">
+                            <input type="text" placeholder="Last Name" required class="bg-white/5 border border-white/10 rounded-lg p-4 w-full focus:outline-none focus:border-emerald-500">
+                        </div>
+                        <input type="tel" placeholder="Phone Number" required class="bg-white/5 border border-white/10 rounded-lg p-4 w-full focus:outline-none focus:border-emerald-500">
+                        <select class="bg-white/5 border border-white/10 rounded-lg p-4 w-full focus:outline-none focus:border-emerald-500">
+                            <option value="">Select Service</option>
+                            <option>Hair Artistry</option>
+                            <option>Zen Spa</option>
+                            <option>Skincare</option>
+                            <option>Bridal Glam</option>
+                        </select>
+                        <textarea placeholder="Your Message" rows="4" class="bg-white/5 border border-white/10 rounded-lg p-4 w-full focus:outline-none focus:border-emerald-500"></textarea>
+                        <button type="submit" class="btn-premium w-full py-4 rounded-lg font-bold uppercase tracking-widest">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-xl font-serif font-bold">JOIE SALON & SPA</div>
+            <div class="flex gap-6 text-xl">
+                <a href="#" class="text-gray-500 hover:text-emerald-500"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-gray-500 hover:text-emerald-500"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-gray-500 hover:text-emerald-500"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p class="text-gray-600 text-sm">© 2024 Joie Salon & Spa. Designed for Luxury.</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="booking-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center px-4">
+        <div class="absolute inset-0 bg-black/90 backdrop-blur-sm" onclick="toggleBooking()"></div>
+        <div class="bg-[#0d1a15] border border-emerald-500/20 w-full max-w-lg rounded-3xl p-8 relative z-10">
+            <button onclick="toggleBooking()" class="absolute top-6 right-6 text-gray-400 hover:text-white"><i class="fas fa-times"></i></button>
+            <h2 class="text-2xl font-serif mb-2">Book Your Joy</h2>
+            <p class="text-gray-400 text-sm mb-8">Select your preferred time and service.</p>
+            
+            <form onsubmit="event.preventDefault(); showMessage();" class="space-y-4">
+                <input type="text" placeholder="Full Name" required class="bg-white/5 border border-white/10 rounded-lg p-3 w-full focus:outline-none focus:border-emerald-500">
+                <input type="tel" placeholder="Phone" required class="bg-white/5 border border-white/10 rounded-lg p-3 w-full focus:outline-none focus:border-emerald-500">
+                <div class="grid grid-cols-2 gap-4">
+                    <input type="date" class="bg-white/5 border border-white/10 rounded-lg p-3 w-full focus:outline-none focus:border-emerald-500">
+                    <input type="time" class="bg-white/5 border border-white/10 rounded-lg p-3 w-full focus:outline-none focus:border-emerald-500">
+                </div>
+                <button type="submit" class="btn-premium w-full py-3 rounded-lg font-bold uppercase text-sm">Confirm Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Mobile Action Bar -->
+    <div class="mobile-action-bar fixed bottom-0 left-0 right-0 z-[60] h-16 bg-emerald-950/90 backdrop-blur-md flex border-t border-white/10">
+        <a href="tel:03002033143" class="flex-1 flex items-center justify-center gap-2 text-white font-bold text-sm">
+            <i class="fas fa-phone-alt"></i> Call
+        </a>
+        <div class="w-px h-8 bg-white/10 self-center"></div>
+        <a href="https://wa.me/923002033143" class="flex-1 flex items-center justify-center gap-2 text-white font-bold text-sm">
+            <i class="fab fa-whatsapp text-lg text-emerald-400"></i> WhatsApp
+        </a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 bg-emerald-600 text-white px-8 py-4 rounded-full shadow-2xl transition-all duration-500 transform translate-y-20 opacity-0 z-[200]">
+        Booking request sent! We'll call you back.
+    </div>
+
+    <script src="index.js"></script>
+
+    <style>
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</body>
+</html>
